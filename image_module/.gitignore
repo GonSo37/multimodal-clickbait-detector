@@ -1,0 +1,17 @@
+# dane surowe i wyniki pośrednie (data/subset.csv i data/subset_stats.json WRZUCAMY do repo)
+data/raw/
+data/features_basic.csv
+data/frames_failed.csv
+frames/
+videos/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# system
+.DS_Store

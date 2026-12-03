@@ -1,0 +1,32 @@
+{
+  "params": {
+    "csv": "data/raw/Final_data.csv",
+    "thumb_root": null,
+    "out": "data/subset.csv",
+    "n_per_class": 500,
+    "test_size": 0.2,
+    "max_per_channel": 60,
+    "min_lang_prob": 0.9,
+    "no_lang_filter": false,
+    "unanimous_only": false,
+    "min_duration": null,
+    "max_duration": null,
+    "require_thumbs": false,
+    "seed": 42
+  },
+  "n_videos": 1000,
+  "per_split_label": {
+    "test": {
+      "0": 100,
+      "1": 100
+    },
+    "train": {
+      "1": 400,
+      "0": 400
+    }
+  },
+  "n_channels": {
+    "test": 6,
+    "train": 29
+  }
+}
